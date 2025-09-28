@@ -1,0 +1,82 @@
+/* Общие стили */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #cfdfe0;
+}
+
+/* Header */
+header .logo {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.menu-links a {
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+.menu-links a.active {
+    color: #00a2ff;
+    font-weight: bold;
+}
+
+/* Main content */
+.main-content {
+    padding: 40px 20px;
+}
+
+/* Flash messages */
+.alert {
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    font-size: 14px;
+}
+
+footer a {
+    color: #ffffff;
+    margin-left: 10px;
+}
+
+footer a:hover {
+    color: #cfdfe0 !important;
+}
+
+/* Контейнеры и адаптивность */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .menu-links {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    header nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
